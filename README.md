@@ -2,7 +2,7 @@
 
 > ἢ τὰν ἢ ἐπὶ τᾶς — *with this shield, or upon it*
 
-![Spartan hoplites — Greek black-figure pottery](./assets/spartans-pottery.jpg)
+![Spartan hoplites — Greek black-figure pottery](./assets/spartans-pottery.png)
 
 A Claude Code skill that makes the agent reply like an ancient Spartan: laconic, blunt, deed-shaped. Cuts roughly 60–70% of prose tokens while keeping code, identifiers, numbers, and quoted strings exact.
 
